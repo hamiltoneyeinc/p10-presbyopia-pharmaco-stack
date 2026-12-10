@@ -1,0 +1,47 @@
+{
+  "project": "P10",
+  "reviewer_family": "codex",
+  "audit_command": "CODEX_NO_CONTEXT=1 codex-audit.sh --effort high",
+  "initial_verdict": "BLOCKED",
+  "verdict": "APPROVED",
+  "second_review_loop": false,
+  "blocking_findings_closed": [
+    {
+      "id": "B1",
+      "summary": "Coarse 64->128->256 wave-optics GCI was 0.510% (> 0.50%) and production N=128 exceeded pupil-plane Nyquist (0.571 cycles/cell) at dusk baseline +3.0 D.",
+      "resolution": "Elevated all production wave-optics sweeps to N = 256 (1024x1024 padded FFT), reducing worst-case pupil-plane edge phase gradient to 0.286 cycles/cell (< 0.50 Nyquist everywhere) enforced via wave_optics_production_nyquist_safe in checks.json (22/22 passed); documented both the coarse 64->128->256 diagnostic (0.510%) and the refined 128->256->512 triplet (p = 1.622, fine GCI 0.197% <= 0.50%) transparently in SPEC.md and paper.typ without loosening expected.json."
+    },
+    {
+      "id": "B2",
+      "summary": "Manuscript overstated FormalGen static domain (2.5-6.5 mm, u in [0,10] vs certified 3.0-6.5 mm, u in [0,50]) and called forward dynamic intertwining a box-to-box bijection.",
+      "resolution": "Corrected paper.typ to report the exact certified FormalGen static box D_0 in [3.0, 6.5] mm and u in [0, 50], and described the dynamic certificate accurately as forward linear modal semiconjugacy / trajectory intertwining (invertible on R^2 onto its image alpha(dom_phys) subset dom_mod, rather than surjective onto dom_mod)."
+    },
+    {
+      "id": "B3",
+      "summary": "Manuscript recommended twilight driving instillation timing and demo named threshold dusk_safe_25pct without validating driving performance.",
+      "resolution": "Reframed manuscript title, protocol, epistemic note, outreach drafts, and demo (renamed dusk_safe_25pct -> dusk_25pct_threshold_met) strictly around model-defined optical illuminance benchmark crossings (eta = 0.25, -0.60 log-unit attenuation), explicitly disclaiming empirical night-driving clearance or prescribing schedules."
+    },
+    {
+      "id": "B4",
+      "summary": "Figure 2A linear secondary y-axis mapped D=2.60 mm to 37.43% instead of 25%, lacked a cone-weighted SCE-I threshold indicator, and prose conflated post-dose reopening time with duration below threshold.",
+      "resolution": "Replaced twinx() with matplotlib secondary_yaxis using exact nonlinear mapping eta = (D/5.20)^2 * 100% (aligning 25% identically with D = 2.60 mm), added the exact cone-weighted SCE-I eta_SCE = 0.25 threshold line (D = 2.25 mm) and crossing marker directly to Figure 2A, and computed/reported post-dose reopening times (6.21 vs 1.46 h, +4.76 h lag) distinctly from total durations below threshold (6.15 vs 1.23 h, +4.92 h longer) in Table 2 and prose."
+    },
+    {
+      "id": "B5",
+      "summary": "Public staged receipt retained workspace SHA-256 hashes for sanitized paper.typ and results.json.",
+      "resolution": "Updated stage_p10.py to compute files_sha256 and receipt_sha256 directly over the exact staged public bytes in github/repo/ (while preserving workspace_receipt_sha256 as provenance), and replayed full verify_p10.sh on host with clean vendor/FormalGen at 84c9d2a5."
+    }
+  ],
+  "advisories_closed": [
+    "A1: Explicitly distinguished Lean asymptotic coherentStrehlAsymp from finite-defocus 2D Fourier wave-optics MTF(15 cpd).",
+    "A2: Qualified Bateman RK4 exact error (4.80e-7) explicitly as fine-step dt = 75 s (also reporting dt = 300 s error 1.60e-4), described 4x4 subcell averaging accurately as cell-midpoint quadrature, and framed the smooth aspheric CN-MFCL check as a robustness witness rather than a universal law.",
+    "A3: Bound hardcoded 1.67 mm via #R(data, 'ace_D_peak_day'), fixed duplicate ++64.4% and Typst abstract semicolons, added Coleman & Raad to Celik et al. (2008), and stated explicit Watson-Yellott 60 deg binocular adapting-field assumptions and NDA clinical calibration target ranges.",
+    "A4: Confirmed zero private commercial paths or symbols in public kit files and verified leak_scan = 0 hits on the staged kit."
+  ],
+  "post_fix_replay": {
+    "command": "verify_p10.sh",
+    "exit_code": 0,
+    "checks_passed": "22/22",
+    "receipt_sha256": "d29a7ce45af15f4df426c445e51a2c6f5edb30d78a40cb9b62a42bc9576bb9cf"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "passed": true,
+  "returncode": 0,
+  "banned_hits": [],
+  "audited_count": 12,
+  "axioms": {
+    "OptoFormalWave3.PresbyopiaStack.bateman_pk_exact_solution_ode": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OptoFormalWave3.PresbyopiaStack.bateman_pk_pos_for_pos_time": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OptoFormalWave3.PresbyopiaStack.hill_pupil_bounds_and_antitone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OptoFormalWave3.PresbyopiaStack.retinal_illuminance_quadratic_loss": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OptoFormalWave3.PresbyopiaStack.dusk_illuminance_penalty_amplification": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OptoFormalWave3.PresbyopiaStack.dusk_safety_reopening_threshold_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OptoFormalWave3.PresbyopiaStack.miotic_multifocal_zone_shutdown_paradox": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OptoFormalWave3.PresbyopiaStack.cn_vs_cd_opposite_pupil_monotonicity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OptoFormalWave3.PresbyopiaStack.monovision_no_radial_zone_shutdown": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Projects.P10.p10_fg_static_bridge_illuminance_and_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Projects.P10.p10_fg_static_bridge_cn_shutdown_trigger": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Projects.P10.p10_fg_dyn_bridge_bateman_conjugacy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "disallowed_axioms": {},
+  "stderr": ""
+}

@@ -1,0 +1,36 @@
+{
+  "all_passed": true,
+  "checks_passed": "22/22",
+  "custom_lean_theorems": 12,
+  "files_sha256": {
+    "evidence/checks.json": "ad959c9bbdbc35ab9406894472d3171447975200db767901a52ac45cffabac1a",
+    "evidence/expected.json": "447a00d89bf8e4999c81126230145f595b10c8c29b9dd136237052465e7a41f8",
+    "evidence/results.json": "324d0db5b67cdd8771602e46ef5cab67026c0d031e77c924f41a2099804f5521",
+    "lean/FormalGenP10DynCertificate.lean": "cb005ad6d1a61d7444fee3ae21735478881ddb155d75084a9502cd135cdb158c",
+    "lean/FormalGenP10StaticCertificate.lean": "a0fffe13170df6283ef703a2917f24f1f7d1e7af14faa417469dff797a95ccc7",
+    "lean/OptoFormalWave3/PresbyopiaStack.lean": "b9baf96f5f7bf7aa171cf45615a7dc860385715d6e1362a5a7b8f06a5a6d16ad",
+    "lean/Projects/P10.lean": "4dbc0c325dfdfa7dcdf743c63bf26667cd89dc41f83958e0aeb1ae1ec8b6abca",
+    "lean/Projects/P10DynCert.lean": "f1f40cefea3f3d806e7f2c63e085cdac50b411d6ad9622b4083046704e1352d5",
+    "lean/Projects/P10StaticCert.lean": "032aef9e924042bfd73f76f6b915b247aa8a90b075259f3a1d6856d0646c85c9",
+    "paper/fig1_p10_paradox_throughfocus_and_pupil.png": "eb8d2b3082f48c1b5b478cf3757fb4d34d150959ee399df598e08c21ee183f15",
+    "paper/fig2_p10_pkpd_dusk_safety_and_gci.png": "682cc6ae0cd56cb9a795268509723f911a6470fff15de45db4c0bbc7f5fa5e10",
+    "paper/paper.pdf": "58d03f9e7fea7364d392fb2480d8c07f4e40f3ba14e0ac053791e4832da552e5",
+    "paper/paper.typ": "e31c8d3f182073b52632cfd1b351fbaf2a5d393dccc80d9a9336ef6a62f637d2"
+  },
+  "formalgen_dyn": {
+    "accepted": true,
+    "audited": 97,
+    "theorems": 52
+  },
+  "formalgen_static": {
+    "accepted": true,
+    "audited": 54,
+    "theorems": 28
+  },
+  "lane": "Lane B Dual-License",
+  "project": "p10-presbyopia-pharmaco-stack",
+  "receipt_sha256": "161af9653eb7212641a8ff9cc72603cab7d2ba0bb112c8474f848d7c826600a0",
+  "vendor_clean": true,
+  "vendor_commit": "84c9d2a565a9c4be022d13d3ca33522b044030e4",
+  "workspace_receipt_sha256": "d29a7ce45af15f4df426c445e51a2c6f5edb30d78a40cb9b62a42bc9576bb9cf"
+}

@@ -1,0 +1,71 @@
+{
+  "project": "p10-presbyopia-pharmaco-stack",
+  "frozen_before_sim": true,
+  "wavelength_nm": 555.0,
+  "mfcl_rc_mm": 1.2,
+  "mfcl_add_D": 2.0,
+  "monovision_add_D": 1.75,
+  "day_luminance_cd_m2": 400.0,
+  "dusk_luminance_cd_m2": 3.0,
+  "dusk_safety_eta_min": 0.25,
+  "checks": {
+    "formalgen_static_accepted": {
+      "must_be": true
+    },
+    "formalgen_dyn_accepted": {
+      "must_be": true
+    },
+    "lean_standard_axioms_only": {
+      "must_be": true
+    },
+    "ode_exact_bateman_max_err": {
+      "max_err": 1e-6
+    },
+    "ode_rk4_gci_fine_pct": {
+      "max_pct": 0.1
+    },
+    "parseval_max_rel_err": {
+      "max_err": 1e-12
+    },
+    "wave_optics_3grid_gci_fine_pct": {
+      "max_pct": 0.5
+    },
+    "wave_optics_phase_disable_sensitivity": {
+      "min_ratio": 1.5
+    },
+    "aceclidine_peak_pupil_below_2mm": {
+      "max_mm": 1.9
+    },
+    "pilocarpine_peak_pupil_range_mm": {
+      "min_mm": 1.9,
+      "max_mm": 2.35
+    },
+    "cn_mfcl_aceclidine_distance_collapse_ratio": {
+      "min_cd_over_cn": 2.5
+    },
+    "cn_mfcl_aceclidine_near_2D_mtf15": {
+      "min_mtf": 0.5
+    },
+    "cd_mfcl_aceclidine_distance_gain_over_baseline_pct": {
+      "min_pct": 40.0
+    },
+    "cd_mfcl_vs_cn_mfcl_opposite_distance_sign": {
+      "must_be": true
+    },
+    "monovision_aceclidine_distance_mtf15": {
+      "min_mtf": 0.55
+    },
+    "monovision_aceclidine_interm_gain": {
+      "min_gain": 0.15
+    },
+    "dusk_aceclidine_peak_eta_below": {
+      "max_eta": 0.15
+    },
+    "dusk_aceclidine_peak_trolands_below": {
+      "max_td": 10.0
+    },
+    "dusk_reopen_aceclidine_minus_pilo_hours": {
+      "min_hours": 3.0
+    }
+  }
+}

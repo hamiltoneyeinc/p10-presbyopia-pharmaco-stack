@@ -1,0 +1,15 @@
+import OptoFormalWave3.PresbyopiaStack
+import Projects.P10
+
+#print axioms OptoFormalWave3.PresbyopiaStack.bateman_pk_exact_solution_ode
+#print axioms OptoFormalWave3.PresbyopiaStack.bateman_pk_pos_for_pos_time
+#print axioms OptoFormalWave3.PresbyopiaStack.hill_pupil_bounds_and_antitone
+#print axioms OptoFormalWave3.PresbyopiaStack.retinal_illuminance_quadratic_loss
+#print axioms OptoFormalWave3.PresbyopiaStack.dusk_illuminance_penalty_amplification
+#print axioms OptoFormalWave3.PresbyopiaStack.dusk_safety_reopening_threshold_iff
+#print axioms OptoFormalWave3.PresbyopiaStack.miotic_multifocal_zone_shutdown_paradox
+#print axioms OptoFormalWave3.PresbyopiaStack.cn_vs_cd_opposite_pupil_monotonicity
+#print axioms OptoFormalWave3.PresbyopiaStack.monovision_no_radial_zone_shutdown
+#print axioms Projects.P10.p10_fg_static_bridge_illuminance_and_bounds
+#print axioms Projects.P10.p10_fg_static_bridge_cn_shutdown_trigger
+#print axioms Projects.P10.p10_fg_dyn_bridge_bateman_conjugacy
