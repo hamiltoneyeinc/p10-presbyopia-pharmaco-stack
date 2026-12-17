@@ -1,0 +1,211 @@
+celik2008:
+  type: article
+  author:
+    - "Celik, Ismail B."
+    - "Ghia, Urmila"
+    - "Roache, Patrick J."
+    - "Freitas, Christopher J."
+    - "Coleman, Hugh W."
+    - "Raad, Peter E."
+  title: "Procedure for estimation and reporting of uncertainty due to discretization in CFD applications"
+  parent:
+    type: periodical
+    title: "Journal of Fluids Engineering"
+    volume: 130
+    issue: 7
+  date: 2008
+  page-range: "078001"
+  serial-number:
+    doi: "10.1115/1.2960953"
+
+charman2014:
+  type: article
+  author:
+    - "Charman, W. N."
+  title: "Developments in the correction of presbyopia I: spectacle and contact lenses"
+  parent:
+    type: periodical
+    title: "Ophthalmic and Physiological Optics"
+    volume: 34
+    issue: 1
+  date: 2014
+  page-range: 8-29
+  serial-number:
+    doi: "10.1111/opo.12091"
+    pmid: "24205890"
+
+charman2019:
+  type: article
+  author:
+    - "Charman, W. N."
+  title: "Pinholes and presbyopia: solution or sideshow?"
+  parent:
+    type: periodical
+    title: "Ophthalmic and Physiological Optics"
+    volume: 39
+    issue: 1
+  date: 2019
+  page-range: 1-10
+  serial-number:
+    doi: "10.1111/opo.12594"
+    pmid: "30628739"
+
+fda2021:
+  type: misc
+  author:
+    - name: "U.S. Food and Drug Administration"
+  title: "VUITY (pilocarpine hydrochloride ophthalmic solution) 1.25%: prescribing information, original approval, NDA 214028"
+  publisher: "Drugs@FDA"
+  date: 2021
+  url: "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214028"
+
+fda2023:
+  type: misc
+  author:
+    - name: "U.S. Food and Drug Administration"
+  title: "VUITY (pilocarpine hydrochloride ophthalmic solution) 1.25%: prescribing information, supplement S-002 revision, NDA 214028"
+  publisher: "Drugs@FDA"
+  date: 2023
+  url: "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214028"
+
+fda2025:
+  type: misc
+  author:
+    - name: "U.S. Food and Drug Administration"
+  title: "VIZZ (aceclidine ophthalmic solution) 1.44%: prescribing information, NDA 218585"
+  publisher: "Drugs@FDA"
+  date: 2025
+  url: "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218585"
+
+hamilton2026:
+  type: misc
+  author:
+    - "Hamilton, Christopher"
+  title: "Formal Optical-Tolerance and Treatment-Zone Defocus Bounds for Myopia-Control Lenses"
+  publisher: "Zenodo"
+  date: 2026
+  serial-number:
+    doi: "10.5281/zenodo.25052809"
+
+lievens2024:
+  type: article
+  author:
+    - "Lievens, C. W."
+    - "Hom, M. M."
+    - "McLaurin, E. B."
+    - "Yuan, J."
+    - "Safyan, E."
+    - "Liu, H."
+  title: "Pilocarpine HCl 1.25% for treatment of presbyopia after laser vision correction: pooled analysis of two phase 3 randomized trials (GEMINI 1 and 2)"
+  parent:
+    type: periodical
+    title: "Journal of Cataract & Refractive Surgery"
+    volume: 50
+    issue: 1
+  date: 2024
+  page-range: 57-63
+  serial-number:
+    doi: "10.1097/j.jcrs.0000000000001313"
+    pmid: "37702453"
+
+marcos1999:
+  type: article
+  author:
+    - "Marcos, S."
+    - "Moreno, E."
+    - "Navarro, R."
+  title: "The depth-of-field of the human eye from objective and subjective measurements"
+  parent:
+    type: periodical
+    title: "Vision Research"
+    volume: 39
+    issue: 12
+  date: 1999
+  page-range: 2039-2049
+  serial-number:
+    doi: "10.1016/s0042-6989(98)00317-4"
+    pmid: "10343788"
+
+marom2026:
+  type: misc
+  author:
+    - "Marom, Lee"
+    - "Buehler, Markus J."
+  title: "FormalGen: Agentic formalization and verification of physical mechanisms for compositional design"
+  publisher: "arXiv:2611.41809, posted November 30, 2026"
+  date: 2026
+  url: "https://arxiv.org/abs/2611.41809"
+  note: "Code: https://github.com/lamm-mit/FormalGen (Apache-2.0)"
+
+ozyol2025:
+  type: article
+  author:
+    - "Özyol, P."
+  title: "Pharmacological pinhole in presbyopia treatment: a brief history from pilocarpine to aceclidine"
+  parent:
+    type: periodical
+    title: "Turkish Journal of Ophthalmology"
+    volume: 55
+    issue: 6
+  date: 2025
+  page-range: 350-351
+  serial-number:
+    doi: "10.4274/tjo.galenos.2025.36524"
+
+stiles1933:
+  type: article
+  author:
+    - "Stiles, W. S."
+    - "Crawford, B. H."
+  title: "The luminous efficiency of rays entering the eye pupil at different points"
+  parent:
+    type: periodical
+    title: "Proceedings of the Royal Society of London. Series B"
+    volume: 112
+    issue: 778
+  date: 1933
+  page-range: 428-450
+  serial-number:
+    doi: "10.1098/rspb.1933.0020"
+
+waring2022:
+  type: article
+  author:
+    - "Waring IV, G. O."
+    - "Price Jr., F. W."
+    - "Wirta, D."
+    - "McCabe, C."
+    - "Moshirfar, M."
+    - "Guo, Q."
+    - "Gore, A."
+    - "Liu, H."
+    - "Safyan, E."
+    - "Robinson, M. R."
+  title: "Safety and efficacy of AGN-190584 in individuals with presbyopia: the GEMINI 1 phase 3 randomized clinical trial"
+  parent:
+    type: periodical
+    title: "JAMA Ophthalmology"
+    volume: 140
+    issue: 4
+  date: 2022
+  page-range: 363-371
+  serial-number:
+    doi: "10.1001/jamaophthalmol.2022.0059"
+    pmid: "35238902"
+
+watson2012:
+  type: article
+  author:
+    - "Watson, A. B."
+    - "Yellott, J. I."
+  title: "A unified formula for light-adapted pupil size"
+  parent:
+    type: periodical
+    title: "Journal of Vision"
+    volume: 12
+    issue: 10
+  date: 2012
+  page-range: "12:1-16"
+  serial-number:
+    doi: "10.1167/12.10.12"
+    pmid: "23012448"
